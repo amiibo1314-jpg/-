@@ -1,0 +1,7 @@
+{
+  "name": "Pink Tech Christmas",
+  "description": "A 3D interactive Christmas experience with gesture control, particle effects, and a dreamy tech aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
